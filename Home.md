@@ -2,7 +2,7 @@
 This module is created for DNN 8.0.0+, it uses AngularJS to create a Single Page Application module (SPA) which allows you to host a chat/discussion/shout box module on your website.
 
 The module has a number of nice features
-- Profanity Check on all post
+- Profanity checking on all post
 - Spam control on the new posts, replies and voting
 - Support for anonymous posting
 - Uses the Quicksetting DNN pattern
@@ -18,6 +18,7 @@ Once you have installed the module you can then add it to a page in your site. T
 
 ![](https://raw.githubusercontent.com/wiki/markmcavoy/ShoutboxSPA/images/shoutbox.png)
 
+User can create new posts, reply to existing and vote up or down post.
 All the settings for the module are available in the Quick Settings menu.
 
 As already stated the module has flood control to stop a user from voting up and article by continually clicking the button. The admin/host account doesn't have any flood control applied.
