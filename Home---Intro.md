@@ -10,7 +10,13 @@ The module has a number of nice features
 - Supports exporting/importing
 - Supports searchable data
 
-# Installing the Module
+### Installing the Module
 To install the module just download the latest release from the Release page on GitHub. Then just install the module using the Host > Extension page in your DNN portal.
 
-# Using the Module
+### Using the Module
+Once you have installed the module you can then add it to a page in your site. The module is called `ShoutboxSpa`.
+
+All the settings for the module are available in the Quick Settings menu.
+TODO
+
+As already stated the module has flood control to stop a user from voting up and article by continually clicking the button. The admin/host account doesn't have any flood control applied.
