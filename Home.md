@@ -16,7 +16,9 @@ To install the module just download the latest release from the Release page on 
 ### Using the Module
 Once you have installed the module you can then add it to a page in your site. The module is called `ShoutboxSpa`.
 
+![](https://raw.githubusercontent.com/wiki/markmcavoy/ShoutboxSPA/images/shoutbox.png)
+
 All the settings for the module are available in the Quick Settings menu.
-TODO
 
 As already stated the module has flood control to stop a user from voting up and article by continually clicking the button. The admin/host account doesn't have any flood control applied.
+The Quick Settings menu allows you to define the time in minutes that must elapse before a user can repeat an action.
