@@ -18,7 +18,7 @@ Once you have installed the module you can then add it to a page in your site. T
 
 ![](https://raw.githubusercontent.com/wiki/markmcavoy/ShoutboxSPA/images/shoutbox.png)
 
-User can create new posts, reply to existing and vote up or down post.
+Users can create new posts, reply to existing and vote up or down posts.
 All the settings for the module are available in the Quick Settings menu.
 
 As already stated the module has flood control to stop a user from voting up and article by continually clicking the button. The admin/host account doesn't have any flood control applied.
